@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to My Corner of the Web</title>
+    <style>
+        /* Warm, modern design styling */
+        :root {
+            --primary: #1e6b7b;
+            --accent: #e07a5f;
+            --bg: #fdfbf7;
+            --card-bg: #ffffff;
+            --text: #2d3748;
+            --muted: #64748b;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 4rem 1.5rem;
+        }
+        .header-content h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        .header-content p { font-size: 1.2rem; opacity: 0.9; font-weight: 300; }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+        }
+        section { margin-bottom: 3.5rem; }
+        h2 { font-size: 1.8rem; margin-bottom: 1rem; color: var(--primary); border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem; }
+        p { margin-bottom: 1rem; font-size: 1.05rem; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .card {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            border: 1px solid #edf2f7;
+        }
+        .card h3 { color: var(--accent); margin-bottom: 0.5rem; font-size: 1.25rem; }
+        .skills-tag {
+            display: inline-block;
+            background-color: #e6f4f5;
+            color: var(--primary);
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin: 0.25rem;
+            font-weight: 500;
+        }
+        .cta-btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: background 0.2s;
+        }
+        .cta-btn:hover { background-color: #c95d42; }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--muted);
+            font-size: 0.9rem;
+            border-top: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Hello, I'm Alex! 👋</h1>
+            <p>Storyteller • Community Builder • Lifelong Learner</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Welcome! I'm Alex, a non-tech native exploring creative projects, photography, and writing. I built this entire site using Gemini and GitHub Pages to show myself that the web is for everyone.</p>
+            <p>By day, I work in project management; by night, I read historical fiction, brew pour-over coffee, and practice landscape photography.</p>
+        </section>
+
+        <section id="projects">
+            <h2>What I'm Working On</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>✍️ Personal Essay Newsletter</h3>
+                    <p>A monthly digest on creativity, curiosity, and living deliberately offline.</p>
+                </div>
+                <div class="card">
+                    <h3>☕ Coffee Adventures</h3>
+                    <p>Cataloging local roasters and reviewing bean tasting profiles.</p>
+                </div>
+                <div class="card">
+                    <h3>🌱 Learning GitHub</h3>
+                    <p>My ongoing journey into web hosting and publishing on the open web!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>My Favorite Things</h2>
+            <div style="margin-top: 1rem;">
+                <span class="skills-tag">Creative Writing</span>
+                <span class="skills-tag">Project Coordination</span>
+                <span class="skills-tag">Photography</span>
+                <span class="skills-tag">Event Planning</span>
+                <span class="skills-tag">Gemini Prompting</span>
+                <span class="skills-tag">Coffee Brewing</span>
+            </div>
+        </section>
+
+        <section id="contact" style="text-align: center;">
+            <h2>Let's Connect!</h2>
+            <p>Have an interesting project or want to say hello?</p>
+            <a href="mailto:your-email@example.com" class="cta-btn">Send Me an Email ✉️</a>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 Alex • Handcrafted with Gemini & GitHub Pages</p>
+    </footer>
+
+</body>
+</html>
